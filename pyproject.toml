@@ -5,8 +5,8 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "cromotex"
 version = "1.0.0"
-description = "CroMoTEX: Cross-Modal Transfer between ECG and Chest X-ray"
-authors = [{name = "Vineet Punyamoorty", email = "vpunyamo@purdue.edu"}]
+description = "CroMoTEX"
+authors = [{name = "Anonymous", email = "anonymous@anonymous.edu"}]
 license = {text = "MIT"}
 dependencies = [
     "torch",
