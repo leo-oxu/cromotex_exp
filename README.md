@@ -1,4 +1,4 @@
-# CroMoTEX: Contrastive Cross-Modal Learning for Infusing Chest X-ray Knowledge into ECGs
+# CroMoTEX
 
 
 ## Dataset download
